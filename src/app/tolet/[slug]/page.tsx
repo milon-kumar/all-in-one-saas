@@ -158,7 +158,7 @@ export default async function ToLetDetailPage({
                   value ? (
                     <div key={key} className="rounded-lg border px-3 py-2 text-sm">
                       <span className="text-xs text-muted-foreground">{key}: </span>
-                      {value}
+                      {value as string}
                     </div>
                   ) : null
                 )}
